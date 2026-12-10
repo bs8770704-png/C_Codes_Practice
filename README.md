@@ -7,6 +7,7 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0015-3sum/) | Medium |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0283-move-zeroes/) | Easy |
@@ -52,4 +53,8 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1512-number-of-good-pairs](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1512-number-of-good-pairs/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 <!---LeetCode Topics End-->
