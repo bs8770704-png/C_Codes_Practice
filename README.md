@@ -14,6 +14,7 @@ C Codes present here
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1672-richest-customer-wealth](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1929-concatenation-of-array](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1929-concatenation-of-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -71,4 +72,8 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1672-richest-customer-wealth/) | Easy |
 <!---LeetCode Topics End-->
