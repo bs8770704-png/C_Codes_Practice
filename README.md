@@ -13,6 +13,7 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0015-3sum/) | Medium |
+| [0125-valid-palindrome](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0125-valid-palindrome/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -38,4 +39,8 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0125-valid-palindrome](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0125-valid-palindrome/) | Easy |
 <!---LeetCode Topics End-->
