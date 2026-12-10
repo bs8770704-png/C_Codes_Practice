@@ -8,6 +8,7 @@ C Codes present here
 | ------- | ------- |
 | [0015-3sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0015-3sum/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0217-contains-duplicate](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0283-move-zeroes/) | Easy |
@@ -27,6 +28,7 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0015-3sum/) | Medium |
+| [0217-contains-duplicate](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Prefix Sum
@@ -37,6 +39,7 @@ C Codes present here
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0217-contains-duplicate](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1512-number-of-good-pairs/) | Easy |
