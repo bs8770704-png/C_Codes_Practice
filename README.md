@@ -47,6 +47,7 @@ C Codes present here
 | [0412-fizz-buzz](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0412-fizz-buzz/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2235-add-two-integers](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/2469-convert-the-temperature/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
