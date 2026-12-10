@@ -9,11 +9,13 @@ C Codes present here
 | [0015-3sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0015-3sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
+| [0283-move-zeroes](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0283-move-zeroes/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0125-valid-palindrome/) | Easy |
+| [0283-move-zeroes](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0283-move-zeroes/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
