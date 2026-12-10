@@ -11,6 +11,7 @@ C Codes present here
 | [0238-product-of-array-except-self](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0283-move-zeroes/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1929-concatenation-of-array](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1929-concatenation-of-array/) | Easy |
 ## Two Pointers
@@ -37,6 +38,7 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
