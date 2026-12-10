@@ -6,6 +6,7 @@ C Codes present here
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0001-two-sum/) | Easy |
 | [0015-3sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0015-3sum/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0217-contains-duplicate](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0217-contains-duplicate/) | Easy |
@@ -39,6 +40,7 @@ C Codes present here
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
