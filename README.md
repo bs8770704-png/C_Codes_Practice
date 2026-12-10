@@ -44,6 +44,7 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0268-missing-number/) | Easy |
+| [0412-fizz-buzz](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0412-fizz-buzz/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Binary Search
@@ -58,6 +59,7 @@ C Codes present here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0125-valid-palindrome/) | Easy |
+| [0412-fizz-buzz](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0412-fizz-buzz/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -69,6 +71,7 @@ C Codes present here
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0412-fizz-buzz](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/0412-fizz-buzz/) | Easy |
 | [1929-concatenation-of-array](https://github.com/bs8770704-png/C_Codes_Practice/tree/main/1929-concatenation-of-array/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
